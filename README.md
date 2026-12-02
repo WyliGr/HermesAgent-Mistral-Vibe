@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> Mistral disabled the use of the Vibe subscription with third-party tools and harnesses. Now your Vibe API Key used on 3rd party software will use your API limits instead of Vibe one.
+
+
 # Mistral AI as Hermes Agent AI Provider
 
 ![Mistral Vibe × Hermes](assets/banner.png)
